@@ -4,6 +4,9 @@ https://geko.cloud/es/nginx-and-ssl-with-certbot-in-docker-alpine/
 
 Al ser contenedores AWS gratuitos la IP no es estatica, se va a probar a implantar una ip dinamica con no-ip
 
+bajarse make
+bajarse gcc
+
 https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/
 
 una vez descargado y configurado el cliente hay que montarlo sobre un servicio de systemctl para ello creamos la configuración.
@@ -27,3 +30,5 @@ WantedBy=multi-user.target
 
 
 https://geko.cloud/es/nginx-and-ssl-with-certbot-in-docker-alpine/
+
+https://crt.sh/?q=keypax-api.hopto.org

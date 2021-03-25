@@ -1,7 +1,25 @@
 Pagina de documentación donde sale como usando lets encrypt redirigir peticiones http a https
 
-https://hub.docker.com/r/staticfloat/nginx-certbot/
+https://github.com/JonasAlfredsson/docker-nginx-certbot/
 
 Al ser contenedores AWS gratuitos la IP no es estatica, se va a probar a implantar una ip dinamica con no-ip
 
 https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/
+
+una vez descargado y configurado el cliente hay que montarlo sobre un servicio de systemctl para ello creamos la configuración.
+
+ubuntu@ip-172-31-39-95:/usr/local/src/noip-2.1.9-1$ sudo cat /etc/systemd/system/noip2.service
+[Unit]
+Description=noip client
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=root
+ExecStart=/usr/local/bin/noip2
+
+[Install]
+WantedBy=multi-user.target

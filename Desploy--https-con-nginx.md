@@ -32,3 +32,7 @@ WantedBy=multi-user.target
 https://geko.cloud/es/nginx-and-ssl-with-certbot-in-docker-alpine/
 
 https://crt.sh/?q=keypax-api.hopto.org
+https://github.com/JonasAlfredsson/docker-nginx-certbot/
+https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/
+https://letsencrypt.org/docs/rate-limits/
+https://my.noip.com/#!/dynamic-dns

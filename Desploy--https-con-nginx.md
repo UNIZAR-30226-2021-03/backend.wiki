@@ -1,6 +1,6 @@
 Pagina de documentación donde sale como usando lets encrypt redirigir peticiones http a https
 
-https://github.com/JonasAlfredsson/docker-nginx-certbot/
+https://geko.cloud/es/nginx-and-ssl-with-certbot-in-docker-alpine/
 
 Al ser contenedores AWS gratuitos la IP no es estatica, se va a probar a implantar una ip dinamica con no-ip
 
@@ -23,3 +23,7 @@ ExecStart=/usr/local/bin/noip2
 
 [Install]
 WantedBy=multi-user.target
+
+
+
+https://geko.cloud/es/nginx-and-ssl-with-certbot-in-docker-alpine/

@@ -14,9 +14,11 @@ Para configurar el arranque automático se define un servicio sobre systemclt:
 [Unit]
 Description=noip client
 After=network.target
+Wants=network.target
 StartLimitIntervalSec=0
 
 [Service]
+ExecStartPre=/bin/sleep 30
 Type=simple
 Restart=always
 RestartSec=1

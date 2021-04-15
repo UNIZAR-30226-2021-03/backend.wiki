@@ -11,6 +11,7 @@ Desde el dashboard de control de noip se puede ver el estado de la redirección 
 
 Para configurar el arranque automático se define un servicio sobre systemclt:
 /etc/systemd/system/noip2.service
+```
 [Unit]
 Description=noip client
 After=network.target
@@ -27,6 +28,7 @@ ExecStart=/usr/local/bin/noip2
 
 [Install]
 WantedBy=multi-user.target
+```
 
 A partir de este punto se puede usar la directiva habitual para controlar el servicio: sudo systemctl (start/stop/enable/status) noip2.service
 

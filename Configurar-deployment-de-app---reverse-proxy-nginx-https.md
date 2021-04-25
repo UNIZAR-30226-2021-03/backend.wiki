@@ -19,7 +19,7 @@ Wants=network.target
 StartLimitIntervalSec=0
 
 [Service]
-ExecStartPre=/bin/sleep 30
+ExecStartPre=ExecStartPre=/bin/sh -c 'until ping -c1 google.com; do sleep 1; done;' #Así espera a que tenga Ip pública
 Type=simple
 Restart=always
 RestartSec=1
